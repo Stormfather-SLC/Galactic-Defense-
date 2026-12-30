@@ -1,0 +1,8 @@
+.godot/
+.import/
+export_credentials.cfg
+.env
+.env.*
+.DS_Store
+Thumbs.db
+*.log

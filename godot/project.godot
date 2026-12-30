@@ -1,0 +1,17 @@
+config_version=5
+[application]
+config/name="Kaiju: Genesis Core"
+run/main_scene="res://main.tscn"
+[display]
+window/size/viewport_width=1152
+window/size/viewport_height=720
+window/stretch/mode="canvas_items"
+window/size/window_width_override=1440
+window/size/window_height_override=900
+[rendering]
+renderer/rendering_method="forward_plus"
+renderer/rendering_method.mobile="gl_compatibility"
+
+anti_aliasing/quality/msaa_3d=0
+anti_aliasing/quality/use_taa=true
+lights_and_shadows/directional_shadow/size=4096
